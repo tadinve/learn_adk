@@ -1,0 +1,7 @@
+Follow the tutorial here:
+https://google.github.io/adk-docs/get-started/quickstart/
+
+Use this link to get the API key:
+https://aistudio.google.com/api-keys
+
+
